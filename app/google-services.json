@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "358597572902",
+    "firebase_url": "https://pr20homyakov-default-rtdb.firebaseio.com",
+    "project_id": "pr20homyakov",
+    "storage_bucket": "pr20homyakov.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358597572902:android:2b41c058d4711a5342a9e7",
+        "android_client_info": {
+          "package_name": "com.example.pr20homyakov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNeIdDVUw5c8nFUKMzDWOBKhgp430iYQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
